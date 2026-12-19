@@ -2224,7 +2224,7 @@ body:not([data-page=intro]) .site-footer{border-top:1px solid var(--blue);box-sh
 /* Approved modular v2: independent rectangular papers, compatible section bounds.
    Shared navigation, footer, scenery and player ownership remain outside these papers. */
 .modular-view{
- --page-title:32px;
+ --page-title:clamp(28px, calc(6.333333px + 3.333333cqw), 32px);
  --section-title:18px;
  --reading-label:16px;
  --reading-note:11px;
@@ -2249,11 +2249,11 @@ body:not([data-page=intro]) .site-footer{border-top:1px solid var(--blue);box-sh
 /* Home: the two actions precede the pool, with the portrait and its quote paired. */
 .modular-view .home-book-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 24px}
 .modular-view .home-book-identity{position:relative;padding-right:16px}
-.modular-view .home-book-identity h1{font-size:64px;line-height:1.04;font-weight:400}
+.modular-view .home-book-identity h1{font-size:clamp(52px, calc(-13px + 10cqw), 64px);line-height:1.04;font-weight:400}
 .modular-view .home-book-name{font-size:22px;font-weight:400}
 .modular-view .home-book-genre{font-size:12px}
 .modular-view .home-book-story{padding-top:20px}
-.modular-view .home-book-story h2{font-size:24px;line-height:1.4}
+.modular-view .home-book-story h2{font-size:clamp(23px, calc(17.583333px + .833333cqw), 24px);line-height:1.4}
 .modular-view .home-book-story>p{font-size:var(--reading-body);line-height:1.8}
 .modular-view .home-book-actions .button{justify-content:center;padding-inline:10px;min-height:48px}
 .modular-view .home-book-actions .button>span{display:none}
